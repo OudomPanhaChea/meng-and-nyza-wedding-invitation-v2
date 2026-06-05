@@ -88,7 +88,12 @@ export default function HeroSection() {
         )
         .fromTo(
           ".hero-title",
-          { opacity: 0, y: 22, scale: 1.04, filter: "blur(6px) brightness(1.8)" },
+          {
+            opacity: 0,
+            y: 22,
+            scale: 1.04,
+            filter: "blur(6px) brightness(1.8)",
+          },
           {
             opacity: 1,
             y: 0,
@@ -136,7 +141,7 @@ export default function HeroSection() {
           "-=0.5",
         )
         .fromTo(
-          ".hero-date p",
+          ".hero-date p, .hero-date .calendar-div",
           { opacity: 0, y: 12, filter: "blur(3px)" },
           {
             opacity: 1,
@@ -283,18 +288,56 @@ export default function HeroSection() {
               </h2>
             </div>
           </div>
+        </div>
+      </div>
 
-          {/* Date */}
-          <div className="hero-date font-moul space-y-2 mt-8">
-            <p>ដែលប្រព្រឹត្តិទៅនៅ</p>
-            <p>{weddingConfig.ceremony.date}</p>
-            <p>ស្ថិតនៅ {weddingConfig.ceremony.venue}</p>
+      <OrnateDivider className="hero-divline mt-2" />
+
+      {/* Date */}
+      <div className="hero-date space-y-6 mt-8 text-center">
+        <p className="font-moul tracking-[0.06em]">ដែលប្រព្រឹត្តិទៅនៅ</p>
+        <div className="flex items-center justify-center gap-2 scale-90 px-3">
+          <div className="font-medium text-center">
+            <p className="font-moul text-base">ថ្ងៃសៅរ៍</p>
+            <p className="font-display italic tracking-[0.15em] uppercase text-sm">
+              Saturday
+            </p>
+          </div>
+
+          <div className="w-0.5 h-18 bg-gold-400 rounded-full calendar-div" />
+
+          <p className="text-2xl font-medium">11</p>
+
+          <div className="w-0.5 h-18 bg-gold-400 rounded-full calendar-div" />
+
+          <div className="font-medium text-center">
+            <p className="text-base font-moul">កក្កដា</p>
+            <p className="font-display italic tracking-[0.15em] uppercase text-sm">
+              July
+            </p>
+          </div>
+
+          <div className="w-0.5 h-18 bg-gold-400 rounded-full calendar-div" />
+
+          <p className="text-2xl font-medium">2026</p>
+
+          <div className="w-0.5 h-18 bg-gold-400 rounded-full calendar-div" />
+
+          <p className="text-2xl font-medium">5:00</p>
+
+          <div className="w-0.5 h-18 bg-gold-400 rounded-full calendar-div" />
+
+          <div className="font-medium text-center">
+            <p className="text-base font-moul">ល្ងាច</p>
+            <p className="font-display italic tracking-[0.15em] uppercase text-sm">
+              PM
+            </p>
           </div>
         </div>
       </div>
 
       {/* Countdown — sits below the invitation card */}
-      <div className="flex gap-2.5 mt-6 mb-10">
+      <div className="flex gap-2.5 mt-8 mb-10">
         {units.map(({ label, v }) => (
           <div
             key={label}
@@ -307,16 +350,10 @@ export default function HeroSection() {
               backdropFilter: "blur(4px)",
             }}
           >
-            <span
-              className="font-display text-4xl leading-none font-bold tabular-nums"
-            >
+            <span className="font-display text-4xl leading-none font-bold tabular-nums">
               {pad(v)}
             </span>
-            <span
-              className="font-hanuman mt-3 font-semibold"
-            >
-              {label}
-            </span>
+            <span className="font-hanuman mt-3 font-semibold">{label}</span>
           </div>
         ))}
       </div>

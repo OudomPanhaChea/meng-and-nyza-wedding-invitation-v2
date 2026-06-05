@@ -246,8 +246,7 @@ function OpenedContent() {
       >
         <main>
           <HeroSection />
-          {/* <CoupleSection /> */}
-          <ScheduleSection />
+          {/* <ScheduleSection /> */}
           <VenueSection />
           <GallerySection />
           <BlessingSection />

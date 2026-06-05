@@ -8,18 +8,18 @@ export const weddingConfig = {
   brideLatin: "PUTH SETHYNYZA",
 
   // Wedding date & time (ISO format)
-  weddingDate: "2026-06-27T13:00:00",
+  weddingDate: "2026-07-11T18:00:00",
 
   // Ceremony details
   ceremony: {
     titleKhmer: "សិរីមង្គលអាពាហ៍ពិពាហ៍",
     titleLatin: "Wedding Ceremony",
-    date: "ថ្ងៃសៅរ៍ ទី27 ខែមិថុនា ឆ្នាំ2026",
-    partyDate: "ថ្ងៃសៅរ៍ ទី27 ខែមិថុនា ឆ្នាំ2026",
-    partyTime: "5:30 នាទីល្ងាច",
-    venue: "ភោជនីយដ្ឋាន ប៊ុន គឹមអ៊ី (តាឡាក់)",
-    address: "ក្រុងប៉ោយប៉ែត​ ខេត្តបន្ទាយមានជ័យ",
-    mapUrl: "https://maps.app.goo.gl/Drs5YZpaLNwHfV8f6?g_st=it",
+    date: "ថ្ងៃសៅរ៍ ទី11 ខែកក្កដា ឆ្នាំ2026",
+    partyDate: "ថ្ងៃសៅរ៍ ទី11 ខែកក្កដា ឆ្នាំ2026",
+    partyTime: "5:00 នាទីល្ងាច",
+    venue: "មជ្ឈមណ្ឌល សុភមង្គល ក្រុងបាត់ដំបង",
+    address: "ក្រុងបាត់ដំបង ខេត្តបាត់ដំបង",
+    mapUrl: "https://maps.app.goo.gl/Mq562njTTR5rZHmf8?g_st=it",
     mapQRCode: mapQRCode,
   },
 
